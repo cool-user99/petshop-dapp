@@ -1,0 +1,26 @@
+{
+  "name": "petshop-dapp",
+  "version": "1.0.0",
+  "description": "Mini-projet DApp PetShop - suivi d'adoption d'animaux sur Ethereum (Truffle + Ganache + web3.js)",
+  "main": "truffle-config.js",
+  "scripts": {
+    "compile": "truffle compile",
+    "migrate": "truffle migrate --network development",
+    "migrate:reset": "truffle migrate --reset --network development",
+    "test": "truffle test --network development",
+    "dev": "lite-server"
+  },
+  "keywords": [
+    "ethereum",
+    "truffle",
+    "solidity",
+    "dapp",
+    "petshop"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "lite-server": "^2.6.1",
+    "truffle": "^5.11.5"
+  }
+}
