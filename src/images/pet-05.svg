@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="240" viewBox="0 0 300 240">
+  <rect width="300" height="240" fill="#e9c46a" />
+  <circle cx="150" cy="95" r="55" fill="#ffffff" fill-opacity="0.25" />
+  <circle cx="120" cy="60" r="16" fill="#ffffff" fill-opacity="0.35" />
+  <circle cx="180" cy="60" r="16" fill="#ffffff" fill-opacity="0.35" />
+  <text x="150" y="110" font-family="Verdana, sans-serif" font-size="42" fill="#ffffff" text-anchor="middle" font-weight="bold">PA</text>
+  <text x="150" y="200" font-family="Verdana, sans-serif" font-size="22" fill="#ffffff" text-anchor="middle">Pablo</text>
+  <text x="150" y="222" font-family="Verdana, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" opacity="0.85">Golden Retriever</text>
+</svg>
