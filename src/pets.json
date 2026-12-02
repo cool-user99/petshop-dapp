@@ -1,0 +1,18 @@
+[
+  { "name": "Sparky", "breed": "Border Collie", "age": 2, "location": "Enclosure 1", "image": "images/pet-01.svg", "adoptionFeeEth": "0.05" },
+  { "name": "Sherlock", "breed": "German Shepherd", "age": 3, "location": "Enclosure 2", "image": "images/pet-02.svg", "adoptionFeeEth": "0.05" },
+  { "name": "Fiona", "breed": "Tabby Cat", "age": 1, "location": "Enclosure 3", "image": "images/pet-03.svg", "adoptionFeeEth": "0.03" },
+  { "name": "Ginger", "breed": "Siamese Cat", "age": 2, "location": "Enclosure 4", "image": "images/pet-04.svg", "adoptionFeeEth": "0.03" },
+  { "name": "Pablo", "breed": "Golden Retriever", "age": 4, "location": "Enclosure 5", "image": "images/pet-05.svg", "adoptionFeeEth": "0.06" },
+  { "name": "Shadow", "breed": "Black Labrador", "age": 3, "location": "Enclosure 6", "image": "images/pet-06.svg", "adoptionFeeEth": "0.05" },
+  { "name": "Lucy", "breed": "Beagle", "age": 1, "location": "Enclosure 7", "image": "images/pet-07.svg", "adoptionFeeEth": "0.04" },
+  { "name": "Bella", "breed": "Persian Cat", "age": 2, "location": "Enclosure 8", "image": "images/pet-08.svg", "adoptionFeeEth": "0.03" },
+  { "name": "Freckles", "breed": "Dalmatian", "age": 3, "location": "Enclosure 9", "image": "images/pet-09.svg", "adoptionFeeEth": "0.05" },
+  { "name": "Rocky", "breed": "Boxer", "age": 4, "location": "Enclosure 10", "image": "images/pet-10.svg", "adoptionFeeEth": "0.05" },
+  { "name": "Simba", "breed": "Maine Coon", "age": 2, "location": "Enclosure 11", "image": "images/pet-11.svg", "adoptionFeeEth": "0.04" },
+  { "name": "Chloe", "breed": "Poodle", "age": 1, "location": "Enclosure 12", "image": "images/pet-12.svg", "adoptionFeeEth": "0.04" },
+  { "name": "Gus", "breed": "Bulldog", "age": 5, "location": "Enclosure 13", "image": "images/pet-13.svg", "adoptionFeeEth": "0.05" },
+  { "name": "Molly", "breed": "Shih Tzu", "age": 2, "location": "Enclosure 14", "image": "images/pet-14.svg", "adoptionFeeEth": "0.03" },
+  { "name": "Buster", "breed": "Rottweiler", "age": 3, "location": "Enclosure 15", "image": "images/pet-15.svg", "adoptionFeeEth": "0.06" },
+  { "name": "Fluffy", "breed": "Ragdoll Cat", "age": 1, "location": "Enclosure 16", "image": "images/pet-16.svg", "adoptionFeeEth": "0.03" }
+]
