@@ -40,6 +40,13 @@
           <div class="col-md-1"><button class="btn btn-primary w-100" type="submit">Ajouter</button></div>
         </form>
 
+        <h5 class="card-title">Retirer un animal</h5>
+        <p class="text-muted small">Le shop est limité à 16 animaux actifs. Retirez-en un (uniquement s'il n'est pas déjà en cours d'adoption) pour libérer une place.</p>
+        <form id="remove-pet-form" class="row g-2 mb-4">
+          <div class="col-md-3"><input class="form-control" name="petId" type="number" min="0" placeholder="ID animal" required /></div>
+          <div class="col-md-2"><button class="btn btn-danger w-100" type="submit">Retirer</button></div>
+        </form>
+
         <h5 class="card-title">Confirmer une adoption en attente</h5>
         <form id="confirm-adoption-form" class="row g-2 mb-4">
           <div class="col-md-3"><input class="form-control" name="petId" type="number" min="0" placeholder="ID animal" required /></div>

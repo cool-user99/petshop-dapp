@@ -268,6 +268,20 @@ const App = {
       }
     });
 
+    $("#remove-pet-form").on("submit", async (e) => {
+      e.preventDefault();
+      if (!this.requireWallet()) return;
+      const f = new FormData(e.target);
+      try {
+        await this.contract.methods.removePet(f.get("petId")).send({ from: this.account });
+        this.showBanner("success", `Animal #${f.get("petId")} retiré.`);
+        e.target.reset();
+        await this.refreshPets();
+      } catch (err) {
+        this.showBanner("danger", "Échec du retrait : " + this.extractError(err));
+      }
+    });
+
     $("#confirm-adoption-form").on("submit", async (e) => {
       e.preventDefault();
       if (!this.requireWallet()) return;
