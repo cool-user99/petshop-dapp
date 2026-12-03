@@ -119,7 +119,16 @@ const App = {
   // Ganache Local. If the user never added that network, MetaMask rejects
   // with error code 4902, in which case we fall back to EIP-3085 to add it
   // first. This removes the need to hunt through MetaMask's menus manually.
+  //
+  // Skips the request entirely when already on the right chain: calling
+  // wallet_switchEthereumChain unconditionally on every page load/reload
+  // can queue a redundant approval behind real transaction requests in
+  // some MetaMask versions, causing "a previous transaction is still
+  // being signed" / stuck confirm dialogs after a few reloads.
   async ensureGanacheNetwork() {
+    const currentChainIdHex = await window.ethereum.request({ method: "eth_chainId" });
+    if (currentChainIdHex.toLowerCase() === GANACHE_CHAIN_ID_HEX.toLowerCase()) return;
+
     try {
       await window.ethereum.request({
         method: "wallet_switchEthereumChain",
