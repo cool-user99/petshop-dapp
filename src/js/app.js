@@ -206,7 +206,7 @@ const App = {
     return `
       <div class="col-md-3 pet-card">
         <div class="card h-100">
-          <img src="${meta.image || ""}" alt="${pet.name}" />
+          <img src="${meta.image || pet.imageUrl || ""}" alt="${pet.name}" />
           <div class="card-body">
             <h5 class="card-title">${pet.name} <small class="text-muted">#${id}</small></h5>
             <p class="card-text mb-1">${pet.breed} — ${pet.age} an(s)</p>
