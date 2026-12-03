@@ -9,6 +9,7 @@ const PETS_JSON_URL = "pets.json";
 // Read-only fallback so the catalogue is visible even without a wallet
 // extension installed/connected (only sending a transaction needs one).
 const FALLBACK_RPC_URL = "http://127.0.0.1:7545";
+const GANACHE_CHAIN_ID_HEX = "0x539"; // 1337
 
 const STATUS_LABELS = ["Disponible", "Adoption en attente de confirmation", "Adopté"];
 const NETWORK_NAMES = {
@@ -94,6 +95,8 @@ const App = {
       const accounts = await window.ethereum.request({ method: "eth_requestAccounts" });
       this.account = accounts[0];
 
+      await this.ensureGanacheNetwork();
+
       const chainIdHex = await window.ethereum.request({ method: "eth_chainId" });
       this.renderNetwork(parseInt(chainIdHex, 16));
 
@@ -109,6 +112,32 @@ const App = {
     } catch (err) {
       console.error(err);
       this.showBanner("warning", "Connexion au portefeuille impossible : " + this.extractError(err));
+    }
+  },
+
+  // Asks MetaMask (EIP-3326) to switch its active network for this site to
+  // Ganache Local. If the user never added that network, MetaMask rejects
+  // with error code 4902, in which case we fall back to EIP-3085 to add it
+  // first. This removes the need to hunt through MetaMask's menus manually.
+  async ensureGanacheNetwork() {
+    try {
+      await window.ethereum.request({
+        method: "wallet_switchEthereumChain",
+        params: [{ chainId: GANACHE_CHAIN_ID_HEX }],
+      });
+    } catch (switchErr) {
+      if (switchErr.code !== 4902) throw switchErr;
+      await window.ethereum.request({
+        method: "wallet_addEthereumChain",
+        params: [
+          {
+            chainId: GANACHE_CHAIN_ID_HEX,
+            chainName: "Ganache Local",
+            nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 },
+            rpcUrls: [FALLBACK_RPC_URL],
+          },
+        ],
+      });
     }
   },
 
